@@ -46,12 +46,10 @@
 	<url>
 		<loc>https://www.wmjrc.com/tags.html</loc>
 		<priority>0.5</priority>
-		<lastmod>2019-01-17T18:44:28+08:00</lastmod>
  	</url>
 	<url>
 		<loc>https://www.wmjrc.com/archive.html</loc>
 		<priority>0.5</priority>
-		<lastmod>2019-01-17T18:43:13+08:00</lastmod>
  	</url>
 	<url>
 		<loc>https://www.wmjrc.com/%e5%85%b6%e5%ae%83.html</loc>
@@ -61,6 +59,5 @@
 	<url>
 		<loc>https://www.wmjrc.com/sitemap.html</loc>
 		<priority>0.5</priority>
-		<lastmod>2018-12-30T15:51:16+08:00</lastmod>
  	</url>
 </urlset>
