@@ -13,8 +13,8 @@
 <meta name="robots" content="index,follow" />
 <!-- <link rel='stylesheet' id='style-css'  href='../wp-content/themes/Git-alpha/style.css' type='text/css' media='all' /> -->
 <link rel="stylesheet" type="text/css" href="../wp-content/cache/wpfc-minified/1fztissk/e3j8.css" media="all"/>
-<meta name="keywords" content="chrome 扩展, 电脑软件, 电脑软件">
-<meta name="description" content="通过 Chrome 开发者工具或扩展切换浏览器的 User-Agent。本文以旧版 User-Agent Switcher 为例。">
+<meta name="keywords" content="Chrome, User-Agent, 电脑软件">
+<meta name="description" content="使用 Chrome 开发者工具的设备模拟功能，自定义浏览器的 User-Agent（UA）。">
 <style type="text/css" id="custom-background-css">
 body.custom-background { background-image: url("../wp-content/uploads/2018/12/2018120305501035.png"); background-position: center center; background-size: auto; background-repeat: repeat; background-attachment: fixed; }
 </style>
@@ -66,13 +66,7 @@ window._deel = {name: '一个垃圾程序员的学习笔记',url: '../wp-content
 </div>
 </header>
 <article class="article-content">
-<div id="article-index">
-<strong>文章目录<a class="hidetoc">[隐藏]</a></strong>
-<ul id="index-ul"><li><a href="#title-0">非插件实现</a></li>
-<li><a href="#title-1">插件实现</a></li>
-</ul>
-</div><h2 id="title-0">非插件实现</h2>
-<p>chrome 浏览器不通过插件自定义 UA 是比较麻烦的，但还是说一下步骤</p>
+<h2 id="title-0">使用 Chrome 开发者工具自定义 UA</h2>
 <p>按 F12 打开开发者工具，然后点击图片里面标出的左边数第二个图标</p>
 <p><a href="../wp-content/uploads/2019/04/2019041215560311.png" rel="box" class="fancybox" title="谷歌（chrome）浏览器自定义UA"><img loading="lazy" class="aligncenter wp-image-2141" src="../wp-content/optimized/uploads/2019/04/2019041215560311.png.marked.webp"  alt="谷歌（chrome）浏览器自定义UA" title="谷歌（chrome）浏览器自定义UA" alt="" width="800" height="429" /></a></p>
 
@@ -82,33 +76,17 @@ window._deel = {name: '一个垃圾程序员的学习笔记',url: '../wp-content
 <p>点击之后，点击下拉框中最下面的 Edit&#8230;选项</p>
 <p><a href="../wp-content/uploads/2019/04/2019041216011781.png" rel="box" class="fancybox" title="谷歌（chrome）浏览器自定义UA"><img loading="lazy" class="aligncenter wp-image-2143" src="../wp-content/optimized/uploads/2019/04/2019041216011781.png.marked.webp"  alt="谷歌（chrome）浏览器自定义UA" title="谷歌（chrome）浏览器自定义UA" alt="" width="800" height="409" /></a></p>
 
-<p>再点击 Add custom devide&#8230;</p>
+<p>再点击 Add custom device&#8230;</p>
 <p><a href="../wp-content/uploads/2019/04/201904121611439.png" rel="box" class="fancybox" title="谷歌（chrome）浏览器自定义UA"><img loading="lazy" class="aligncenter wp-image-2144" src="../wp-content/optimized/uploads/2019/04/201904121611439.png.marked.webp"  alt="谷歌（chrome）浏览器自定义UA" title="谷歌（chrome）浏览器自定义UA" alt="" width="800" height="429" /></a></p>
 
 <p>然后填写相关配置即可</p>
 <p><a href="../wp-content/uploads/2019/04/2019041216135469.png" rel="box" class="fancybox" title="谷歌（chrome）浏览器自定义UA"><img loading="lazy" class="aligncenter wp-image-2145" src="../wp-content/optimized/uploads/2019/04/2019041216135469.png.marked.webp"  alt="谷歌（chrome）浏览器自定义UA" title="谷歌（chrome）浏览器自定义UA" alt="" width="800" height="429" /></a></p>
 
-<h2 id="title-1">插件实现</h2>
-<p>使用插件的好处是不需要进入开发者模式就可直接切换，并且无需自己设置分辨率，自动适配</p>
-<p>下面以旧版 User-Agent Switcher 为例。</p>
-<p><a href="../wp-content/uploads/2019/04/2019041216181858.png" rel="box" class="fancybox" title="谷歌（chrome）浏览器自定义UA"><img loading="lazy" class="aligncenter wp-image-2146" src="../wp-content/optimized/uploads/2019/04/2019041216181858.png.marked.webp"  alt="谷歌（chrome）浏览器自定义UA" title="谷歌（chrome）浏览器自定义UA" alt="" width="800" height="202" /></a></p>
-
-
-<p id="download-file">原扩展详情页已不可用。可在 <a href="https://chromewebstore.google.com/search/User-Agent%20Switcher?hl=zh-CN" target="_blank" rel="noopener noreferrer nofollow">Chrome 应用商店搜索 User-Agent Switcher</a>，同名扩展不一定出自原作者，安装前请核对开发者和权限。</p>
-<p>插件安装后，点击插件图标，然后点击 Options</p>
-<p><a href="../wp-content/uploads/2019/04/2019041216272419.png" rel="box" class="fancybox" title="谷歌（chrome）浏览器自定义UA"><img loading="lazy" class="aligncenter wp-image-2147" src="../wp-content/optimized/uploads/2019/04/2019041216272419.png.marked.webp"  alt="谷歌（chrome）浏览器自定义UA" title="谷歌（chrome）浏览器自定义UA" alt="" width="800" height="429" /></a></p>
-
-<p>然后点击+New User-Agent</p>
-<p><a href="../wp-content/uploads/2019/04/201904121628392.png" rel="box" class="fancybox" title="谷歌（chrome）浏览器自定义UA"><img loading="lazy" class="aligncenter wp-image-2148" src="../wp-content/optimized/uploads/2019/04/201904121628392.png.marked.webp"  alt="谷歌（chrome）浏览器自定义UA" title="谷歌（chrome）浏览器自定义UA" alt="" width="800" height="429" /></a></p>
-
-<p>在这里输入相关配置即可</p>
-<p><a href="../wp-content/uploads/2019/04/2019041216294597.png" rel="box" class="fancybox" title="谷歌（chrome）浏览器自定义UA"><img loading="lazy" class="aligncenter wp-image-2149" src="../wp-content/optimized/uploads/2019/04/2019041216294597.png.marked.webp"  alt="谷歌（chrome）浏览器自定义UA" title="谷歌（chrome）浏览器自定义UA" alt="" width="800" height="429" /></a></p>
-
 <hr /><div class="open-message">版权所有丨如未注明 , 均为原创丨本网站采用<a href="http://creativecommons.org/licenses/by-nc-sa/3.0/"  rel="nofollow" target="_blank" title="BY-NC-SA授权协议">BY-NC-SA</a>协议进行授权 <br >转载请注明原文链接：<a href="./2140.html" target="_blank" title="谷歌（chrome）浏览器自定义UA">谷歌（chrome）浏览器自定义UA</a></div>		      <div class="article-social">
 <span class="action static-likes" title="历史点赞数" style="cursor:default;background-color:#f78585;color:#fff"><i class="fa fa-heart-o"></i>喜欢 (<span class="count">11</span>)</span><span class="or"><style>.article-social .weixin:hover{background:#fff;}</style><a class="weixin" style="border-bottom:0px;font-size:15pt;cursor:pointer;">赏<div class="weixin-popover"><div class="popover bottom in"><div class="arrow"></div><div class="popover-title"><center>[]</center></div><div class="popover-content"><img loading="lazy" width="200px" height="200px" src="../wp-content/optimized/uploads/2020/03/2020031716213962.png.webp" ></div></div></div></a></span><span class="action action-share bdsharebuttonbox"><i class="fa fa-share-alt"></i>分享 (<span class="bds_count" data-cmd="count" title="累计分享0次">0</span>)<div class="action-popover"><div class="popover top in"><div class="arrow"></div><div class="popover-content"><a href="#" class="sinaweibo fa fa-weibo" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_qzone fa fa-star" data-cmd="qzone" title="分享到QQ空间"></a><a href="#" class="qq fa fa-qq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_renren fa fa-renren" data-cmd="renren" title="分享到人人网"></a><a href="#" class="bds_weixin fa fa-weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_more fa fa-ellipsis-h" data-cmd="more"></a></div></div></div></span></div>
 </article>
 <footer class="article-footer">
-<div class="article-tags"><i class="fa fa-tags"></i><a href="./tag/chrome-扩展/index.html" rel="tag">chrome 扩展</a><a href="./tag/pcsoftware/index.html" rel="tag">电脑软件</a></div></footer>
+<div class="article-tags"><i class="fa fa-tags"></i><a href="./tag/chrome/index.html" rel="tag">chrome</a><a href="./tag/pcsoftware/index.html" rel="tag">电脑软件</a></div></footer>
 <nav class="article-nav">
 <span class="article-nav-prev"><i class="fa fa-angle-double-left"></i> <a href="./2100.html" rel="prev">简单查看别的网站用了什么wordpress主题/插件</a></span>
 <span class="article-nav-next"><a href="./2137.html" rel="next">网站只能在微信打开，浏览器打开跳转到百度的破解方法</a>  <i class="fa fa-angle-double-right"></i></span>
@@ -121,13 +99,11 @@ window._deel = {name: '一个垃圾程序员的学习笔记',url: '../wp-content
 <li class="related_box"  >
 <a href="./3072.html" title="chrome浏览器百度网盘倍速播放插件" target="_blank"><img loading="lazy" class="thumb" style="width:185px;height:110px" src="../wp-content/optimized/uploads/2020/04/2020040210040946.png.w506.webp" alt="chrome浏览器百度网盘倍速播放插件" /><br><span class="r_title">chrome浏览器百度网盘倍速播放插件</span></a>
 </li>
-<li class="related_box"  >
-<a href="./2845.html" title="加密chrome浏览器书签" target="_blank"><img loading="lazy" class="thumb" style="width:185px;height:110px" src="../wp-content/optimized/uploads/2019/11/2019110116004348.png.w506.webp" alt="加密chrome浏览器书签" /><br><span class="r_title">加密chrome浏览器书签</span></a>
-</li>
+
 </ul>
 <div class="relates">
 <ul>
-<li><i class="fa fa-minus"></i><a href="./1722.html">四六级没过不要紧，这两款工具助你提高英语水平</a></li><li><i class="fa fa-minus"></i><a href="./1347.html">优化百度搜索页面及结果</a></li>
+<li><i class="fa fa-minus"></i><a href="./1722.html">四六级没过不要紧，这两款工具助你提高英语水平</a></li>
 </ul></div></div>		</div>
 <div id="comment-ad" class="banner banner-related"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
 <!-- PC文章页，相关文章下 -->
