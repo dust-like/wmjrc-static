@@ -14,7 +14,7 @@
 <!-- <link rel='stylesheet' id='style-css'  href='../wp-content/themes/Git-alpha/style.css' type='text/css' media='all' /> -->
 <link rel="stylesheet" type="text/css" href="../wp-content/cache/wpfc-minified/1fztissk/e3j8.css" media="all"/>
 <meta name="keywords" content="按键精灵, 杂谈, 按键精灵, 杂谈">
-<meta name="description" content="前言 按键精灵如果没有检测更新功能，当脚本有改动就无法及时通知到用户，所以这篇文章就介绍一下如何为脚本增加检测更新功能 介绍 增加检测更新功能需要一个稳定的网页来放置更新信息，这个网页所在的网站并不一定非要是你的，如果能保证贴吧帖子不被删，在贴吧开个帖子也能用  当然如果自己有一个网站当然是最好的，我这里就直接在本站开了一个页面，专门用来放置更新信息../quickmacro_update.html">
+<meta name="description" content="为按键精灵脚本增加版本检测功能，示例中的页面地址需要替换为自己的更新页。">
 <style type="text/css" id="custom-background-css">
 body.custom-background { background-image: url("../wp-content/uploads/2018/12/2018120305501035.png"); background-position: center center; background-size: auto; background-repeat: repeat; background-attachment: fixed; }
 </style>
@@ -75,7 +75,7 @@ window._deel = {name: '一个垃圾程序员的学习笔记',url: '../wp-content
 <p>按键精灵如果没有检测更新功能，当脚本有改动就无法及时通知到用户，所以这篇文章就介绍一下如何为脚本增加检测更新功能</p>
 <h2 id="title-1">介绍</h2>
 <p>增加检测更新功能需要一个稳定的网页来放置更新信息，这个网页所在的网站并不一定非要是你的，如果能保证贴吧帖子不被删，在贴吧开个帖子也能用</p>
-<p>当然如果自己有一个网站当然是最好的，我这里就直接在本站开了一个页面，专门用来放置更新信息<a href="../quickmacro_update.html" target="_blank" rel="noopener noreferrer">../quickmacro_update.html</a></p>
+<p>下面以 example.com 为例，实际使用时请替换为自己的更新页地址。</p>
 <p><a href="../wp-content/uploads/2019/04/2019041311242875.png" rel="box" class="fancybox" title="按键精灵手机版增加更新检测功能"><img width="1920" height="896" loading="lazy" class="aligncenter size-full wp-image-2171" src="../wp-content/optimized/uploads/2019/04/2019041311242875.png.marked.webp"  alt="按键精灵手机版增加更新检测功能" title="按键精灵手机版增加更新检测功能" alt="" /></a></p>
 
 <p>下面是检测更新部分的代码</p>
@@ -85,7 +85,7 @@ ScreenX = GetScreenX()
 ScreenY = GetScreenY()
 
 vnow = 1.09
-code = URL.Get(&quot;../quickmacro_update.html&quot;/index.html)
+code = URL.Get(&quot;https://example.com/update.html&quot;)
 
 x = InStr(1,code,&quot;最新版本号：&quot;)
 x = x + 18
@@ -94,7 +94,7 @@ vnew = Mid(code, x, 6)
 If CSng(vnew) &gt; vnow Then 
 	ShowMessage &quot;有新版本，请前往下载&quot;, 3000, ((ScreenX / 2) - 200), (ScreenY / 2)
 	Delay 2000
-	ShanHai.openweb(&quot;www.wmjrc.com/quickmacro_update.html&quot;)  
+	ShanHai.openweb(&quot;https://example.com/update.html&quot;)
 Else 
 	ShowMessage &quot;当前已是最新版本&quot;, 3000, ((ScreenX / 2) - 200), (ScreenY / 2)
 	Delay 2000
@@ -119,7 +119,7 @@ If vnew = null Then
 ElseIf vnew &gt; vnow  Then
 	ShowMessage &quot;有新版本，正在前往下载&quot;, 3000, ((ScreenX / 2) - 200), (ScreenY / 2)
 	Delay 2000
-	ShanHai.openweb(&quot;www.wmjrc.com/quickmacro_update.html&quot;)
+	ShanHai.openweb(&quot;https://example.com/update.html&quot;)
 Else 
 	ShowMessage &quot;当前已是最新版本&quot;, 3000, ((ScreenX / 2) - 200), (ScreenY / 2)
 	Delay 2000
@@ -190,9 +190,7 @@ data-ad-slot="6753663732"></ins>
 <li>
 <a target="_blank" href="./1809.html" title="新浪微博按照日期筛选微博的方法" ><span class="thumbnail"><img loading="lazy" width="100px" height="64px" src="../wp-content/optimized/uploads/2019/01/beepress3-1547483032.jpeg.w200.webp" alt="新浪微博按照日期筛选微博的方法" /></span><span class="text">新浪微博按照日期筛选微博的方法</span><span class="muted">2019-03-13</span><span class="muted">0</span></a>
 </li>
-<li>
-<a target="_blank" href="./1781.html" title="Office 2010 激活工具" ><span class="thumbnail"><img loading="lazy" width="100px" height="64px" src="../wp-content/optimized/uploads/2019/03/2019031017370246.png.w200.webp" alt="Office 2010 激活工具" /></span><span class="text">Office 2010 激活工具</span><span class="muted">2019-03-10</span><span class="muted">0</span></a>
-</li>
+
 <li>
 <a target="_blank" href="./2891.html" title="Python实现区域填充的递归算法" ><span class="thumbnail"><img loading="lazy" width="100px" height="64px" src="../wp-content/optimized/uploads/2019/11/201911191544423.png.w200.webp" alt="Python实现区域填充的递归算法" /></span><span class="text">Python实现区域填充的递归算法</span><span class="muted">2019-11-19</span><span class="muted">0</span></a>
 </li>

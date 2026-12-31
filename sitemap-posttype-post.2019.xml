@@ -11,15 +11,6 @@
 		http://www.google.com/schemas/sitemap-image/1.1
 		http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
 	<url>
-		<loc>https://www.wmjrc.com/archives/2462.html</loc>
-		<priority>0.6</priority>
-		<lastmod>2022-08-22T18:41:34+08:00</lastmod>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/06/2019060811131639.png</image:loc>
-			<image:title><![CDATA[2019060811131639]]></image:title>
-		</image:image>
- 	</url>
-	<url>
 		<loc>https://www.wmjrc.com/archives/2598.html</loc>
 		<priority>0.9</priority>
 		<lastmod>2022-06-30T00:31:21+08:00</lastmod>
@@ -114,90 +105,9 @@
 		</image:image>
  	</url>
 	<url>
-		<loc>https://www.wmjrc.com/archives/1315.html</loc>
-		<priority>0.4</priority>
-		<lastmod>2021-05-07T14:12:15+08:00</lastmod>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/01/2019012613242942.png</image:loc>
-			<image:title><![CDATA[2019012613242942]]></image:title>
-		</image:image>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/01/2019012613141910.png</image:loc>
-			<image:title><![CDATA[2019012613141910]]></image:title>
-		</image:image>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/01/2019012613105740.png</image:loc>
-			<image:title><![CDATA[2019012613105740]]></image:title>
-		</image:image>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/01/2019012613091398.png</image:loc>
-			<image:title><![CDATA[2019012613091398]]></image:title>
-		</image:image>
- 	</url>
-	<url>
-		<loc>https://www.wmjrc.com/archives/1383.html</loc>
-		<priority>0.4</priority>
-		<lastmod>2020-05-30T14:36:51+08:00</lastmod>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/01/2019013123464580.png</image:loc>
-			<image:title><![CDATA[2019013123464580]]></image:title>
-		</image:image>
- 	</url>
-	<url>
-		<loc>https://www.wmjrc.com/archives/1658.html</loc>
-		<priority>0.4</priority>
-		<lastmod>2020-05-30T14:34:50+08:00</lastmod>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/02/2019040605181481.png</image:loc>
-			<image:title><![CDATA[2019040605181481]]></image:title>
-		</image:image>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/02/2019022200240265.png</image:loc>
-			<image:title><![CDATA[2019022200240265]]></image:title>
-		</image:image>
- 	</url>
-	<url>
 		<loc>https://www.wmjrc.com/archives/3176.html</loc>
 		<priority>0.3</priority>
 		<lastmod>2020-05-15T19:18:25+08:00</lastmod>
- 	</url>
-	<url>
-		<loc>https://www.wmjrc.com/archives/2936.html</loc>
-		<priority>0.3</priority>
-		<lastmod>2020-05-11T18:52:02+08:00</lastmod>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/10/2020012612233232.png</image:loc>
-			<image:title><![CDATA[2020012612233232]]></image:title>
-		</image:image>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/10/202001261146357.png</image:loc>
-			<image:title><![CDATA[202001261146357]]></image:title>
-		</image:image>
- 	</url>
-	<url>
-		<loc>https://www.wmjrc.com/archives/1871.html</loc>
-		<priority>0.2</priority>
-		<lastmod>2020-04-15T18:18:13+08:00</lastmod>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/03/beepress6-1553049711.jpg</image:loc>
-			<image:title><![CDATA[beepress6-1553049711]]></image:title>
-		</image:image>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/03/beepress8-1553049710.jpg</image:loc>
-			<image:title><![CDATA[beepress8-1553049710]]></image:title>
-		</image:image>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/03/beepress8-1553049710-1.jpg</image:loc>
-			<image:title><![CDATA[beepress8-1553049710-1]]></image:title>
-		</image:image>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/03/beepress8-1553049709.jpg</image:loc>
-			<image:title><![CDATA[beepress8-1553049709]]></image:title>
-		</image:image>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/03/beepress10-1553049708.jpeg</image:loc>
-			<image:title><![CDATA[beepress10-1553049708]]></image:title>
-		</image:image>
  	</url>
 	<url>
 		<loc>https://www.wmjrc.com/archives/1941.html</loc>
@@ -299,11 +209,6 @@
 		<loc>https://www.wmjrc.com/archives/2905.html</loc>
 		<priority>0.2</priority>
 		<lastmod>2019-12-18T09:45:19+08:00</lastmod>
- 	</url>
-	<url>
-		<loc>https://www.wmjrc.com/archives/1705.html</loc>
-		<priority>0.2</priority>
-		<lastmod>2019-11-25T22:02:00+08:00</lastmod>
  	</url>
 	<url>
 		<loc>https://www.wmjrc.com/archives/2891.html</loc>
@@ -436,16 +341,6 @@
 		<lastmod>2019-05-13T23:54:41+08:00</lastmod>
  	</url>
 	<url>
-		<loc>https://www.wmjrc.com/archives/2318.html</loc>
-		<priority>0.1</priority>
-		<lastmod>2019-05-13T23:52:41+08:00</lastmod>
- 	</url>
-	<url>
-		<loc>https://www.wmjrc.com/archives/2052.html</loc>
-		<priority>0.1</priority>
-		<lastmod>2019-05-13T23:50:31+08:00</lastmod>
- 	</url>
-	<url>
 		<loc>https://www.wmjrc.com/archives/1460.html</loc>
 		<priority>0.1</priority>
 		<lastmod>2019-05-13T17:56:29+08:00</lastmod>
@@ -481,19 +376,9 @@
 		<lastmod>2019-04-24T11:57:14+08:00</lastmod>
  	</url>
 	<url>
-		<loc>https://www.wmjrc.com/archives/1781.html</loc>
-		<priority>0.1</priority>
-		<lastmod>2019-04-24T11:39:26+08:00</lastmod>
- 	</url>
-	<url>
 		<loc>https://www.wmjrc.com/archives/1150.html</loc>
 		<priority>0.1</priority>
 		<lastmod>2019-04-23T14:48:40+08:00</lastmod>
- 	</url>
-	<url>
-		<loc>https://www.wmjrc.com/archives/2215.html</loc>
-		<priority>0.7</priority>
-		<lastmod>2019-04-22T10:26:26+08:00</lastmod>
  	</url>
 	<url>
 		<loc>https://www.wmjrc.com/archives/2186.html</loc>
@@ -509,11 +394,6 @@
 		<loc>https://www.wmjrc.com/archives/2137.html</loc>
 		<priority>0.1</priority>
 		<lastmod>2019-04-13T01:07:48+08:00</lastmod>
- 	</url>
-	<url>
-		<loc>https://www.wmjrc.com/archives/2081.html</loc>
-		<priority>0.1</priority>
-		<lastmod>2019-04-06T12:13:42+08:00</lastmod>
  	</url>
 	<url>
 		<loc>https://www.wmjrc.com/archives/2009.html</loc>
@@ -591,11 +471,6 @@
 		<lastmod>2019-02-25T23:15:02+08:00</lastmod>
  	</url>
 	<url>
-		<loc>https://www.wmjrc.com/archives/1611.html</loc>
-		<priority>0.1</priority>
-		<lastmod>2019-02-21T23:23:02+08:00</lastmod>
- 	</url>
-	<url>
 		<loc>https://www.wmjrc.com/archives/1559.html</loc>
 		<priority>0.1</priority>
 		<lastmod>2019-02-18T23:25:53+08:00</lastmod>
@@ -626,11 +501,6 @@
 		<lastmod>2019-02-10T10:39:07+08:00</lastmod>
  	</url>
 	<url>
-		<loc>https://www.wmjrc.com/archives/1421.html</loc>
-		<priority>0.1</priority>
-		<lastmod>2019-02-04T11:02:03+08:00</lastmod>
- 	</url>
-	<url>
 		<loc>https://www.wmjrc.com/archives/1418.html</loc>
 		<priority>0.1</priority>
 		<lastmod>2019-02-03T10:41:25+08:00</lastmod>
@@ -649,11 +519,6 @@
 		<loc>https://www.wmjrc.com/archives/1372.html</loc>
 		<priority>0.1</priority>
 		<lastmod>2019-01-30T23:06:30+08:00</lastmod>
- 	</url>
-	<url>
-		<loc>https://www.wmjrc.com/archives/1341.html</loc>
-		<priority>0.1</priority>
-		<lastmod>2019-01-28T18:57:28+08:00</lastmod>
  	</url>
 	<url>
 		<loc>https://www.wmjrc.com/archives/917.html</loc>
@@ -706,11 +571,6 @@
 		<lastmod>2019-01-20T23:37:56+08:00</lastmod>
  	</url>
 	<url>
-		<loc>https://www.wmjrc.com/archives/1105.html</loc>
-		<priority>0.1</priority>
-		<lastmod>2019-01-20T17:32:27+08:00</lastmod>
- 	</url>
-	<url>
 		<loc>https://www.wmjrc.com/archives/1087.html</loc>
 		<priority>0.1</priority>
 		<lastmod>2019-01-19T23:16:29+08:00</lastmod>
@@ -754,11 +614,6 @@
 		<loc>https://www.wmjrc.com/archives/945.html</loc>
 		<priority>0.1</priority>
 		<lastmod>2019-01-14T20:56:08+08:00</lastmod>
- 	</url>
-	<url>
-		<loc>https://www.wmjrc.com/archives/896.html</loc>
-		<priority>0.1</priority>
-		<lastmod>2019-01-13T18:30:16+08:00</lastmod>
  	</url>
 	<url>
 		<loc>https://www.wmjrc.com/archives/866.html</loc>

@@ -11,19 +11,6 @@
 		http://www.google.com/schemas/sitemap-image/1.1
 		http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
 	<url>
-		<loc>https://www.wmjrc.com/quickmacro_update.html</loc>
-		<priority>0.5</priority>
-		<lastmod>2021-05-24T11:16:30+08:00</lastmod>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/04/2019042204200238.png</image:loc>
-			<image:title><![CDATA[2019042204200238]]></image:title>
-		</image:image>
-		<image:image>
-			<image:loc>https://www.wmjrc.com/wp-content/uploads/2019/04/201904220419264.png</image:loc>
-			<image:title><![CDATA[201904220419264]]></image:title>
-		</image:image>
- 	</url>
-	<url>
 		<loc>https://www.wmjrc.com/dh.html</loc>
 		<priority>0.5</priority>
 		<lastmod>2019-11-27T14:35:33+08:00</lastmod>

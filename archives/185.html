@@ -14,7 +14,7 @@
 <!-- <link rel='stylesheet' id='style-css'  href='../wp-content/themes/Git-alpha/style.css' type='text/css' media='all' /> -->
 <link rel="stylesheet" type="text/css" href="../wp-content/cache/wpfc-minified/1fztissk/e3j8.css" media="all"/>
 <meta name="keywords" content="GD库, wordpress, 资源分享">
-<meta name="description" content="简介 博客显示缩略图需要GD库的支持，而安装GD库需要先安装依赖包，昨天我因为装GD库找了半天依赖包，最后用上谷歌才把四个都找齐  这里就把四个依赖包分享给大家  分别是：   	freetype-2.4.0.tar.bz2  	jpegsrc.v9.tar.gz  	zlib-1.2.8.tar.gz  	libpng-1.6.16.tar.gz  下载">
+<meta name="description" content="FreeType、JPEG、zlib 和 libpng 的官方源码下载入口。">
 <style type="text/css" id="custom-background-css">
 body.custom-background { background-image: url("../wp-content/uploads/2018/12/2018120305501035.png"); background-position: center center; background-size: auto; background-repeat: repeat; background-attachment: fixed; }
 </style>
@@ -72,9 +72,9 @@ window._deel = {name: '一个垃圾程序员的学习笔记',url: '../wp-content
 <li><a href="#title-1">下载</a></li>
 </ul>
 </div><h2 id="title-0">简介</h2>
-<p>博客显示缩略图需要 GD 库的支持，而安装 GD 库需要先安装依赖包，昨天我因为装 GD 库找了半天依赖包，最后用上谷歌才把四个都找齐</p>
-<p>这里就把四个依赖包分享给大家</p>
-<p>分别是：</p>
+<p>编译 GD 库时，字体渲染和不同图片格式需要相应的依赖库。</p>
+
+<p>以下是当时使用的源码包版本：</p>
 <ul>
 <li>freetype-2.4.0.tar.bz2</li>
 <li>jpegsrc.v9.tar.gz</li>
@@ -82,7 +82,7 @@ window._deel = {name: '一个垃圾程序员的学习笔记',url: '../wp-content
 <li>libpng-1.6.16.tar.gz</li>
 </ul>
 <h2 id="title-1">下载</h2>
-<p style="text-align: center;"><a class="lhb" id="download-file" href="/downloads/gd%E5%BA%93%E4%BE%9D%E8%B5%96%E5%8C%85.zip" download rel="nofollow" title="gd库依赖包.zip">点击下载</a></p>
+<p id="download-file"><a href="https://freetype.org/download.html" target="_blank" rel="noopener noreferrer nofollow">FreeType</a> · <a href="https://www.ijg.org/" target="_blank" rel="noopener noreferrer nofollow">JPEG（Independent JPEG Group）</a> · <a href="https://zlib.net/" target="_blank" rel="noopener noreferrer nofollow">zlib</a> · <a href="https://www.libpng.org/pub/png/libpng.html" target="_blank" rel="noopener noreferrer nofollow">libpng</a></p>
 <hr /><div class="open-message">版权所有丨如未注明 , 均为原创丨本网站采用<a href="http://creativecommons.org/licenses/by-nc-sa/3.0/"  rel="nofollow" target="_blank" title="BY-NC-SA授权协议">BY-NC-SA</a>协议进行授权 <br >转载请注明原文链接：<a href="./185.html" target="_blank" title="安装GD库所需依赖包分享">安装GD库所需依赖包分享</a></div>		      <div class="article-social">
 <span class="action static-likes" title="历史点赞数" style="cursor:default;background-color:#f78585;color:#fff"><i class="fa fa-heart-o"></i>喜欢 (<span class="count">0</span>)</span><span class="or"><style>.article-social .weixin:hover{background:#fff;}</style><a class="weixin" style="border-bottom:0px;font-size:15pt;cursor:pointer;">赏<div class="weixin-popover"><div class="popover bottom in"><div class="arrow"></div><div class="popover-title"><center>[]</center></div><div class="popover-content"><img loading="lazy" width="200px" height="200px" src="../wp-content/optimized/uploads/2020/03/2020031716213962.png.webp" ></div></div></div></a></span><span class="action action-share bdsharebuttonbox"><i class="fa fa-share-alt"></i>分享 (<span class="bds_count" data-cmd="count" title="累计分享0次">0</span>)<div class="action-popover"><div class="popover top in"><div class="arrow"></div><div class="popover-content"><a href="#" class="sinaweibo fa fa-weibo" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_qzone fa fa-star" data-cmd="qzone" title="分享到QQ空间"></a><a href="#" class="qq fa fa-qq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_renren fa fa-renren" data-cmd="renren" title="分享到人人网"></a><a href="#" class="bds_weixin fa fa-weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_more fa fa-ellipsis-h" data-cmd="more"></a></div></div></div></span></div>
 </article>
@@ -90,7 +90,7 @@ window._deel = {name: '一个垃圾程序员的学习笔记',url: '../wp-content
 <div class="article-tags"><i class="fa fa-tags"></i><a href="./tag/gd/index.html" rel="tag">GD库</a><a href="./tag/wordpress/index.html" rel="tag">wordpress</a></div></footer>
 <nav class="article-nav">
 <span class="article-nav-prev"><i class="fa fa-angle-double-left"></i> <a href="./175.html" rel="prev">WordPress 文章封面图及缩略图加载失败的解决方法</a></span>
-<span class="article-nav-next"><a href="./192.html" rel="next">按键精灵制作王者荣耀自动刷金币【初步完结】</a>  <i class="fa fa-angle-double-right"></i></span>
+<span class="article-nav-next"><a href="./565.html" rel="next">手机后台录像软件</a>  <i class="fa fa-angle-double-right"></i></span>
 </nav>
 <div id="donatecoffee" style="overflow:auto;display:none;"><img loading="lazy" width="400" height="400" alt="支持作者一杯咖啡" src="../wp-content/optimized/uploads/2020/03/2020031716213962.png.webp"></div>
 <div class="related_top">
